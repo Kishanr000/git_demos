@@ -1,1 +1,4 @@
 just a test case for git
+git init
+git status
+git remote -v
